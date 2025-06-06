@@ -80,5 +80,5 @@ int ldrGetValue() {
 ```
 
 ## Sáida do Serial Monitor
-![Screenshot_20250606_163540](https://github.com/user-attachments/assets/16ea669a-b093-436f-8108-284bf95d6b9d)
 
+![Screenshot_20250606_181525](https://github.com/user-attachments/assets/acead2f9-1a67-4770-8746-c301870025cc)
