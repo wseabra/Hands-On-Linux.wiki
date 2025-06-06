@@ -4,6 +4,8 @@
 Pino do led na porta G13.
 Pino do LDR na porta G34.
 
+O circuito consiste em duas partes: o output na parte do led e o input da parte do LDR. A saída da ESP32 pelo modulo de desenvolvimento tem 5V de tensão, valor que excede a capacidade do led, por isso é posto um resistor em série para reduzir a corrente e dividir a tensão. Na parte do input o LDR esta em série com um resistor configurando um divisor de tensão, cuja tensão no resistor muda conforme a resistencia do LDR muda, tensão essa que é lida pela porta da ESP32 e interpretada.
+
 Principais Dúvidas:
 Como montar corretamente o protótipo.
 
