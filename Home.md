@@ -3,7 +3,7 @@
 ![WhatsApp Image 2025-06-06 at 16 36 45](https://github.com/user-attachments/assets/84b1bf85-3574-4583-b675-afd8e5a5df05)
 
 Pino do led na porta G13.
-Pino do LDR na porta g34.
+Pino do LDR na porta G34.
 
 Principais Dúvidas:
 Como montar corretamente o protótipo.
