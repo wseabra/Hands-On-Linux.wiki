@@ -1,5 +1,6 @@
-![WhatsApp Image 2025-06-06 at 16 47 05](https://github.com/user-attachments/assets/6e941ab9-b143-47df-85fa-89f40488613e)
-![WhatsApp Image 2025-06-06 at 16 36 45](https://github.com/user-attachments/assets/cded2e71-0922-4e08-829d-f6f8acd826e3)
+![Imagem 1](https://github.com/user-attachments/assets/6e941ab9-b143-47df-85fa-89f40488613e?raw=true)
+![Imagem 2](https://github.com/user-attachments/assets/cded2e71-0922-4e08-829d-f6f8acd826e3?raw=true)
+
 
 Pino do led na porta G13.
 Pino do LDR na porta G34.
