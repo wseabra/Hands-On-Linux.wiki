@@ -1,5 +1,6 @@
 https://drive.google.com/file/d/1gwU31GG8OvKkn8TK0CicR43Tdp5hjE0H/view?usp=sharing
-https://drive.google.com/file/d/12xNDCFE4OMVEIVphuREeytFrUHG1sA1K/view?usp=sharing
+![](https://drive.google.com/u/0/drive-viewer/AKGpihZmuCStzcD2LkVwFpbKs4XbrY0iOHz1q2LlI8VBySJ2TJ9GCUkSPJTu9McA5k1w9Nq3acUxzVvdN7Onn1zTqbS7vtBwiwI5_9I=s1600-rw-v1)
+![imagens](https://drive.google.com/u/0/drive-viewer/AKGpihZmuCStzcD2LkVwFpbKs4XbrY0iOHz1q2LlI8VBySJ2TJ9GCUkSPJTu9McA5k1w9Nq3acUxzVvdN7Onn1zTqbS7vtBwiwI5_9I=s1600-rw-v1)
 
 Pino do led na porta G13.
 Pino do LDR na porta G34.
