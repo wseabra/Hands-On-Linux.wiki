@@ -1,2 +1,15 @@
-![WhatsApp Image 2025-06-06 at 16 36 45](https://github.com/user-attachments/assets/702cb056-deae-40f5-80ce-3a2b75cb09d7)
 
+![WhatsApp Image 2025-06-06 at 16 47 05](https://github.com/user-attachments/assets/34063eae-b5f8-4bb6-82a5-ff1cd9bb67b8)
+![WhatsApp Image 2025-06-06 at 16 36 45](https://github.com/user-attachments/assets/84b1bf85-3574-4583-b675-afd8e5a5df05)
+
+Principais Dúvidas:
+Como montar corretamente o protótipo.
+
+O que é uma entrada analógica e como ela funciona.
+
+Dificuldades no entendimento do código que interage com o ESP32.
+
+Principais Soluções:
+Apoio e colaboração da equipe para resolver problemas práticos durante a montagem e programação.
+
+Orientações do monitor e uso da plataforma do curso para esclarecer dúvidas técnicas e revisar conceitos.
