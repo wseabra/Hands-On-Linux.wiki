@@ -2,6 +2,9 @@
 ![WhatsApp Image 2025-06-06 at 16 47 05](https://github.com/user-attachments/assets/34063eae-b5f8-4bb6-82a5-ff1cd9bb67b8)
 ![WhatsApp Image 2025-06-06 at 16 36 45](https://github.com/user-attachments/assets/84b1bf85-3574-4583-b675-afd8e5a5df05)
 
+Pino do led na porta G13.
+Pino do LDR na porta g34.
+
 Principais Dúvidas:
 Como montar corretamente o protótipo.
 
