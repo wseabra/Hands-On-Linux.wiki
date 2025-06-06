@@ -13,3 +13,8 @@ Principais Soluções:
 Apoio e colaboração da equipe para resolver problemas práticos durante a montagem e programação.
 
 Orientações do monitor e uso da plataforma do curso para esclarecer dúvidas técnicas e revisar conceitos.
+
+Waldomiro Seabra: Implementação e ajuste no código;
+Bruno Solimões: Montagem do protótipo;
+Laiana Cavalcante: Montagem do protótipo;
+Jefferson Damião: Montagem do protótipo.
