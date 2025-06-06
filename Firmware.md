@@ -78,3 +78,7 @@ int ldrGetValue() {
     return (int)ldrVal;
 }
 ```
+
+## Sáida do Serial Monitor
+![Screenshot_20250606_163540](https://github.com/user-attachments/assets/16ea669a-b093-436f-8108-284bf95d6b9d)
+
