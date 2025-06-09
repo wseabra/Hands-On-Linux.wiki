@@ -1,4 +1,4 @@
-Definição de sysfs e suas funções:
+Definição de sysfs e algumas funções:
 
 É um sistema de arquivos virtual no Linux que expõe informações sobre dispositivos, drivers, e subsistemas do kernel para o espaço de usuário, ou seja, o usuário pode ver, ler e até escrever valores diretamente no kernel através de arquivos especiais, como se fossem arquivos normais.
 Algumas funções:
