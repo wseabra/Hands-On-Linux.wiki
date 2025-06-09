@@ -3,4 +3,4 @@ Esta função envia uma mensagem em um volume simples para um determinado endpoi
 
 <VIDEO>
 
-MAiN LINE - SARAH JULIA BACK LINE - WALDOMIRO SEABRA
+MAIN LINE - SARAH JULIA BACK LINE - WALDOMIRO SEABRA
