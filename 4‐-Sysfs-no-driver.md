@@ -16,5 +16,5 @@ static struct kobj_attribute  led_attribute = __ATTR(led, S_IRUGO | S_IWUSR, att
 1. attr_show: É um ponteiro para a função que será executada quando o arquivo for lido. 
 1. attr_store: É um ponteiro para a função que será executada quando algo for escrito no arquivo.
 
-Jefferson Damião: Escrita do código;
-Sarah Julia: Escrita do código;
+* Jefferson Damião: Escrita do código;
+* Sarah Julia: Escrita do código;
