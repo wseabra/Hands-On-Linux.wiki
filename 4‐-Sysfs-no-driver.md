@@ -9,8 +9,7 @@ Algumas funções:
 Atributos da struct kobj_attribute e suas funções:
 static struct kobj_attribute  led_attribute = __ATTR(led, S_IRUGO | S_IWUSR, attr_show, attr_store);
 1. led:Esse é o nome do arquivo que será criado dentro do diretório,
-1. S_IRUGO | S_IWUSR: Define as permissões do arquivo.
-* S_IRUGO: Concede permissão de leitura (Read) para o usuário (User), grupo (Group) e outros (Others)
+1. S_IRUGO: Concede permissão de leitura (Read) para o usuário (User), grupo (Group) e outros (Others)
 1. S_IWUSR: Concede permissão de escrita (Write) apenas para o usuário (User), que geralmente é o root
 1. attr_show: É um ponteiro para a função que será executada quando o arquivo for lido. 
 1. attr_store: É um ponteiro para a função que será executada quando algo for escrito no arquivo. 
