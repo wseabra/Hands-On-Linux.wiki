@@ -1,4 +1,4 @@
-Definição de sysfs e algumas funções:
+**Definição de sysfs e algumas funções:**
 
 É um sistema de arquivos virtual no Linux que expõe informações sobre dispositivos, drivers, e subsistemas do kernel para o espaço de usuário, ou seja, o usuário pode ver, ler e até escrever valores diretamente no kernel através de arquivos especiais, como se fossem arquivos normais.
 Algumas funções:
@@ -6,7 +6,7 @@ Algumas funções:
 * Alterar configurações de dispositivos ou módulos do kernel;
 * Interagir com drivers personalizados.
 
-Atributos da struct kobj_attribute e suas funções:
+**Atributos da struct kobj_attribute e suas funções:**
 ```
 static struct kobj_attribute  led_attribute = __ATTR(led, S_IRUGO | S_IWUSR, attr_show, attr_store);
 ```
