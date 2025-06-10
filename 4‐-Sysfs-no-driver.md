@@ -18,3 +18,6 @@ static struct kobj_attribute  led_attribute = __ATTR(led, S_IRUGO | S_IWUSR, att
 
 * Jefferson Damião: Escrita do código;
 * Sarah Julia: Escrita do código;
+* Waldomiro: Escrita do código;
+* Bruno: Escrita do código;
+* Laiana: Escrita do código;
